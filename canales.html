@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet" />
+    <link href="./css/main.css" rel="stylesheet" />
+    <title>Registro de Canales</title>
+</head>
+
+<body>
+    <div class="main">
+        <div class="menu">
+            <div class="menu_mark mark_can"></div>
+            <div class="logo"></div>
+            <div class="reg_div" onclick="window.location.href='./usuarios.html'">
+                <span class="text_menu">Registrar usuario</span>
+            </div>
+            <div class="can_div selected" onclick="window.location.href='./canales.html'">
+                <span class="text_menu text_sel">Canales</span>
+            </div>
+            <div class="op_div" onclick="window.location.href='./oportunidades.html'">
+                <span class="text_menu">Oportunidades</span>
+            </div>
+            <div class="hom_div" onclick="window.location.href='./homologaciones.html'">
+                <span class="text_menu">Homologaciones</span>
+            </div>
+        </div>
+
+        <div class="screen">
+            <span class="label_title">Registro de canal nuevo</span>
+            <button id="myBtn" class="button_view">
+                <span class="text_view">Ver canales</span>
+            </button>
+            <div id="form-messages"></div>
+
+        <form id="canal-form">
+            <div class="input_name">
+                <span class="label_input">Nombre del canal</span>
+                <input type="text" class="input" placeholder="Nombre" id="nombre" name="nombre">
+            </div>
+            <div class="select_com">
+                <span class="label_input">Comercial</span>
+                <select class="input" id="comercial" name="comercial">
+                    <option value="" disabled selected>Seleccione el comercial</option>
+                    <option value="Comercial 1">Comercial 1</option>
+                    <option value="Comercial 2">Comercial 2</option>
+                    <option value="Comercial 3">Comercial 3</option>
+                    <option value="Comercial 4">Comercial 4</option>
+                    <option value="Comercial 5">Comercial 5</option>
+                </select>
+            </div>
+            <div class="input_pais">
+                <span class="label_input">País</span>
+                <select class="input" id="pais" name="pais">
+                    <option value="" disabled selected>Seleccione el país</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Chile">Chile</option>
+                    <option value="Perú">Perú</option>
+                    <option value="Venezuela">Venezuela</option>
+                    <option value="Ecuador">Ecuador</option>
+                    <option value="Puerto Rico">Puerto Rico</option>
+                    <option value="Panamá">Panamá</option>
+                </select>
+            </div>
+            <button type="submit" class="button_send" style="top: 520px">
+                <span class="text_send">Registrar</span>
+            </button>
+            <button type="button" class="button_back" onclick="resetForm()" style="top: 520px;">
+                <span class="text_back">Regresar</span>
+            </button>
+        </form>
+    </div>
+
+    <div class="modal-overlay"></div>
+    <div class="modal1" id="modalSuccess">
+        <h3>Canales registrados</h3>
+        <button id="closeModal">Cerrar</button>
+    </div>
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p class=""><button class="button_modal">Editar</button><button class="button_modal">X</button>Canal 1</p>
+        </div>
+    </div>
+    <script src="./canales.js"></script>
+</body>
+</html>

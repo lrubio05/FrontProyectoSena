@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="https://fonts.googleapis.com/css?family=Barlow&display=swap" rel="stylesheet" />
+    <link href="./css/main.css" rel="stylesheet" />
+    <title>Registro Usuarios</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+</head>
+
+<body>
+    <div class="main">
+        <div class="menu">
+            <div class="menu_mark mark_reg"></div>
+            <div class="logo"></div>
+            <div class="reg_div selected" onclick="window.location.href='./usuarios.html'">
+                <span class="text_menu text_sel">Registrar usuario</span>
+            </div>
+            <div class="can_div" onclick="window.location.href='./canales.html'">
+                <span class="text_menu">Canales</span>
+            </div>
+            <div class="op_div" onclick="window.location.href='./oportunidades.html'">
+                <span class="text_menu">Oportunidades</span>
+            </div>
+            <div class="hom_div" onclick="window.location.href='./homologaciones.html'">
+                <span class="text_menu">Homologaciones</span>
+            </div>
+        </div>
+
+        <div class="screen">
+            <span class="label_title">Registro de usuario nuevo</span>
+            <button id="myBtn" class="button_view" style="width: 150px;">
+                <span class="text_view">Ver Usuarios</span>
+            </button>
+            <div id="form-messages"></div>
+
+            <form id="user-form">
+                <div class="input_name">
+                    <span class="label_input">Nombre</span>
+                    <input name="nombre" type="text" class="input" placeholder="Nombre" id="nombre">
+                </div>
+                <div class="input_mail">
+                    <span class="label_input">Correo</span>
+                    <input name="correo" type="text" class="input" placeholder="Correo" id="correo">
+                </div>
+                <div class="input_user">
+                    <span class="label_input">Usuario</span>
+                    <input name="username" type="text" class="input" placeholder="Usuario" id="username">
+                </div>
+                <div class="input_pass">
+                    <span class="label_input">Contraseña</span>
+                    <input name="password" type="password" class="input" placeholder="Contraseña" id="password">
+                </div>
+                <div class="input_rol">
+                    <span class="label_input">Rol</span>
+                    <select name="rol" class="input" id="rol">
+                        <option value="" disabled selected>Seleccione el rol</option>
+                        <option value="Operador">Operador</option>
+                        <option value="Lider">Lider</option>
+                        <option value="Directivo">Directivo</option>
+                        <option value="Visualizador">Visualizador</option>
+                    </select>
+                </div>
+                <div class="input_area">
+                    <span class="label_input">Área</span>
+                    <select name="area" class="input" id="area">
+                        <option value="" disabled selected>Seleccione el área</option>
+                        <option value="Pre-Sales">Pre-Sales</option>
+                        <option value="Comercial">Comercial</option>
+                        <option value="Operaciones">Operaciones</option>
+                    </select>
+                </div>
+                <button type="submit" class="button_send">
+                    <span class="text_send">Registrar</span>
+                </button>
+                <button type="button" class="button_back" onclick="resetForm()">
+                    <span class="text_back">Regresar</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+<div class="modal-overlay"></div>
+<div class="modal1" id="modalSuccess">
+    <h3>Usuarios registrados</h3>
+    <button id="closeModal">Cerrar</button>
+</div>
+<div id="myModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <p class=""><button class="button_modal">Editar</button><button class="button_modal">X</button></p>
+    </div>
+</div>
+<script src="./usuarios.js"></script>
+</body>
+</html>

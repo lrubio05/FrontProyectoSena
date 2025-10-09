@@ -30,34 +30,31 @@
             <span class="text_view">Ver homologación</span>
         </button>
 
-        <div class="input_name">
-            <span class="label_input">Nombre de la marca</span>
-            <input type="text" class="input" placeholder="Nombre de la marca">
-        </div>
-        <div class="input_mail">
-            <span class="label_input">Oportunidad</span>
-            <select class="input">
-                <option value="" disabled selected>Seleccione la Oportunidad</option>
-                <option value="Oportunidad 1">Oportunidad 1</option>
-                <option value="Oportunidad 2">Oportunidad 2</option>
-                <option value="Oportunidad 3">Oportunidad 3</option>
-            </select>
-        </div>
+        <form id="homologacionForm">
+            <div class="input_name">
+                <span class="label_input">Nombre de la marca</span>
+                <input type="text" name="nombreHomol" class="input" placeholder="Nombre de la marca">
+            </div>
+            <div class="input_oport">
+                <span class="label_input">Oportunidad</span>
+                <select name="id_oportunidad" class="input">
+                    <option value="" disabled selected>Seleccione la Oportunidad</option>
+                </select>
+            </div>
 
-        <button class="button_send" style="top: 420px;">
-            <span class="text_send">Registrar</span>
-        </button>
-        <button class="button_back" style="top: 420px;">
-            <span class="text_back">Regresar</span>
-        </button>
+            <button type="submit" class="button_send" style="top: 420px;">
+                <span class="text_send">Registrar</span>
+            </button>
+            <button type="button" class="button_back" style="top: 420px;">
+                <span class="text_back">Regresar</span>
+            </button>
+        </form>
     </div>
 
-    <div id="myModal" class="modal">
+    <div type="button" id="myModal" class="modal">
         <div class="modal-content">
           <span class="close">&times;</span>
           <p class=""><button class="button_modal">Editar</button><button id="evBtn" class="button_modal">Evento</button>Homologación 1</p>
-          <p class=""><button class="button_modal">Editar</button><button class="button_modal">Evento</button>Homologación 2</p>
-          <p class=""><button class="button_modal">Editar</button><button class="button_modal">Evento</button>Homologación 3</p>
         </div>
     </div>
 
@@ -66,7 +63,7 @@
         <div class="modal-content">
           <span class="close">&times;</span>
           <p class=""><b>Agregar evento</b></p>
-          <p><textarea type="" rows="4" cols="40"></textarea></p>
+          <p><textarea name="detalle_evento" rows="4" cols="40"></textarea></p>
           <p class=""><button id="save" class="button_modal">Guardar</button></p>
         </div>
     </div>
@@ -112,6 +109,7 @@
             }
         }
     </script>
+    <script src="./homologaciones.js"></script>
 </body>
 
 </html>

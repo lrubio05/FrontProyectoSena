@@ -31,43 +31,47 @@
             <span class="text_view">Ver oportunidades</span>
         </button>
 
-        <div class="input_name">
-            <span class="label_input">Nombre del canal</span>
-            <input type="text" class="input" placeholder="Nombre">
-        </div>
+        <form id="oportunidad-form">
+            <div class="input_name">
+                <span class="label_input">Nombre de la oportunidad</span>
+                <input id="nombre" name="nombre" type="text" class="input" placeholder="Nombre">
+            </div>
 
-        <div class="select_com">
-            <span class="label_input">Canal</span>
-            <select class="input">
-                <option value="" disabled selected>Seleccione el canal</option>
-                <option value="123">Canal 1</option>
-                <option value="456">Canal 2</option>
-            </select>
-        </div>
-        
-        <div class="input_pais">
-            <span class="label_input">País</span>
-            <select class="input">
-                <option value="" disabled selected>Seleccione el país</option>
-                <option value="mercedes">Pre-Sales</option>
-                <option value="audi">Commercial</option>
-            </select>
-        </div>
-        
-        <button class="button_send" style="top:550px">
-            <span class="text_send">Registrar</span>
-        </button>
-        <button class="button_back" style="top:550px">
-            <span class="text_back">Regresar</span>
-        </button>
+            <div class="select_com">
+                <span class="label_input">Canal</span>
+                <select id="id_canal" name="id_canal" class="input">
+                    <option value="" disabled selected>Seleccione el canal</option>
+                </select>
+            </div>
+            
+            <div class="input_pais">
+                <span class="label_input">País</span>
+                <select id="pais" name="pais" class="input">
+                    <option value="" disabled selected>Seleccione el país</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Chile">Chile</option>
+                    <option value="Perú">Perú</option>
+                    <option value="Venezuela">Venezuela</option>
+                    <option value="Ecuador">Ecuador</option>
+                    <option value="Puerto Rico">Puerto Rico</option>
+                    <option value="Panamá">Panamá</option>
+                </select>
+            </div>
+
+            <button type="submit" class="button_send" style="top:550px">
+                <span class="text_send">Registrar</span>
+            </button>
+            <button type="button" class="button_back" style="top:550px">
+                <span class="text_back">Regresar</span>
+            </button>
+        </form>
     </div>
 
     <div id="myModal" class="modal">
         <div class="modal-content">
           <span class="close">&times;</span>
           <p class=""><button class="button_modal">Editar</button>Oportunidad 1</p>
-          <p class=""><button class="button_modal">Editar</button>Oportunidad 2</p>
-          <p class=""><button class="button_modal">Editar</button>Oportunidad 3</p>
         </div>
     </div>
 
@@ -93,5 +97,5 @@
         }
     </script>
 </body>
-
+<script src="./oportunidades.js"></script>
 </html>

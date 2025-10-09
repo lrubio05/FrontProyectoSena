@@ -239,7 +239,7 @@ html, body {
   left: 1004px;
   overflow: hidden;
 }
-.input_mail {
+.input_mail, .input_oport {
   width: 320px;
   height: 84px;
   background-repeat: no-repeat;
